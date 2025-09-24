@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Keyboard</title>
+        <!-- tailwind -->
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <link href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css" rel="stylesheet" />
+        <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+        <!-- script  -->
+        <script src="./script.js"></script>
+        <!-- Font awesome -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+                integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+                crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+        <div class=" pt-5 mt-5">
+                <h1 class="text-center font-semibold text-5xl  mt-3 mb-5">Virtual Keyboard</h1>
+                <div class="bg-gray-900 p-5 mx-auto mt-5 w-3/4 ">
+                        <!-- <input id="m" type="text"
+                class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-7xl   p-2.5  dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500  m-5 "> -->
+
+                        <textarea id="data" rows="4"
+                                class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 focus:ring-blue-500 focus:border-blue-500 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500 "
+                                placeholder="Write your thoughts here..."></textarea>
+                        <div class="m-5">
+                                <!-- 12345 -->
+                                <div class="grid grid-flow-col auto-rows-max gap-x-2 my-2">
+                                        <div><button onclick="displayValue('`')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">`</button>
+                                        </div>
+                                        <div><button onclick="displayValue('1')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">1</button>
+                                        </div>
+                                        <div><button onclick="displayValue('2')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">2</button>
+                                        </div>
+                                        <div><button onclick="displayValue('3')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">3</button>
+                                        </div>
+                                        <div><button onclick="displayValue('4')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">4</button>
+                                        </div>
+                                        <div><button onclick="displayValue('5')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">5</button>
+                                        </div>
+                                        <div><button onclick="displayValue('6')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">6</button>
+                                        </div>
+                                        <div><button onclick="displayValue('7')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">7</button>
+                                        </div>
+                                        <div><button onclick="displayValue('8')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">8</button>
+                                        </div>
+                                        <div><button onclick="displayValue('9')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">9</button>
+                                        </div>
+                                        <div><button onclick="displayValue('0')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">0</button>
+                                        </div>
+                                        <div><button onclick="displayValue('-')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">-</button>
+                                        </div>
+                                        <div><button onclick="displayValue('=')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">+</button>
+                                        </div>
+                                        <div><button onclick="removeItem()"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">Backspace</button>
+                                        </div>
+                                </div>
+                                <!-- qwerty -->
+                                <div class="grid grid-flow-col auto-rows-max gap-x-2 my-2">
+                                        <div><button onclick="tabKey()"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">Tab</button>
+                                        </div>
+                                        <div><button onclick="displayValue('q')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">q</button>
+                                        </div>
+                                        <div><button onclick="displayValue('w')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">w</button>
+                                        </div>
+                                        <div><button onclick="displayValue('e')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">e</button>
+                                        </div>
+                                        <div><button onclick="displayValue('r')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">r</button>
+                                        </div>
+                                        <div><button onclick="displayValue('t')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">t</button>
+                                        </div>
+                                        <div><button onclick="displayValue('y')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">y</button>
+                                        </div>
+                                        <div><button onclick="displayValue('u')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">u</button>
+                                        </div>
+                                        <div><button onclick="displayValue('i')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">i</button>
+                                        </div>
+                                        <div><button onclick="displayValue('o')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">o</button>
+                                        </div>
+                                        <div><button onclick="displayValue('p')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">p</button>
+                                        </div>
+                                        <div><button onclick="displayValue('[')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">[</button>
+                                        </div>
+                                        <div><button onclick="displayValue(']')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">]</button>
+                                        </div>
+                                        <div><button onclick="displayValue('\\')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">\</button>
+                                        </div>
+                                </div>
+                                <!-- asdfg -->
+                                <div class="grid grid-flow-col auto-rows-max gap-x-2 my-2">
+                                        <div><button id="caps" onclick="toggleCaps()"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">Caps
+                                                        Lock</button></div>
+                                        <div><button onclick="displayValue('a')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">a</button>
+                                        </div>
+                                        <div><button onclick="displayValue('s')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">s</button>
+                                        </div>
+                                        <div><button onclick="displayValue('d')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">d</button>
+                                        </div>
+                                        <div><button onclick="displayValue('f')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">f</button>
+                                        </div>
+                                        <div><button onclick="displayValue('g')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">g</button>
+                                        </div>
+                                        <div><button onclick="displayValue('h')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">h</button>
+                                        </div>
+                                        <div><button onclick="displayValue('j')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">j</button>
+                                        </div>
+                                        <div><button onclick="displayValue('k')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">k</button>
+                                        </div>
+                                        <div><button onclick="displayValue('l')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">l</button>
+                                        </div>
+                                        <div><button onclick="displayValue(';')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">;</button>
+                                        </div>
+                                        <div><button onclick="displayValue('*')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">*</button>
+                                        </div>
+                                        <div><button onclick="enterKey()"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">Enter</button>
+                                        </div>
+                                </div>
+                                <!-- zxcvb -->
+                                <div class="grid grid-flow-col auto-rows-max  gap-x-2 my-2">
+                                        <div><button onclick="displayValue('?')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">?</button>
+                                        </div>
+                                        <div><button onclick="displayValue('z')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">z</button>
+                                        </div>
+                                        <div><button onclick="displayValue('x')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">x</button>
+                                        </div>
+                                        <div><button onclick="displayValue('c')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">c</button>
+                                        </div>
+                                        <div><button onclick="displayValue('v')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">v</button>
+                                        </div>
+                                        <div><button onclick="displayValue('b')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">b</button>
+                                        </div>
+                                        <div><button onclick="displayValue('n')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">n</button>
+                                        </div>
+                                        <div><button onclick="displayValue('m')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">m</button>
+                                        </div>
+                                        <div><button onclick="displayValue(',')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">,</button>
+                                        </div>
+                                        <div><button onclick="displayValue('.')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">.</button>
+                                        </div>
+                                        <div><button onclick="displayValue('/')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">/</button>
+                                        </div>
+                                        <div><button onclick="displayValue('=')"
+                                                        class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">=</button>
+                                        </div>
+                                </div>
+                                <!-- space bar -->
+                                <!-- <div class="grid grid-flow-col auto-rows-max  gap-x-2 my-2">
+                    <div><button onclick="displayValue('0')" class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">Ctrl</button></div>
+                    <div><button onclick="displayValue('z')" class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">Alt</button></div>
+                    <div><button onclick="displayValue('x')" class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-5 py-2.5 me-1 mb-2  w-3xl h-full text-xl"></button></div>
+                    <div><button onclick="displayValue('c')" class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">Ctrl</button></div>
+                    <div><button onclick="displayValue('v')" class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl">Alt</button></div>
+                    <div><button onclick="displayValue('b')" class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl"></button></div>
+                    <div><button onclick="displayValue('n')" class="focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2  w-full h-full text-xl"></button></div>
+                </div> -->
+
+                                <div class="flex gap-2 my-2">
+                                        <button onclick="displayValue('{')"
+                                                class="w-16 focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2 h-14 text-xl">{</button>
+                                        <button onclick="displayValue('}')"
+                                                class="w-16 focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2 h-14 text-xl">}</button>
+                                        <button onclick="SpacebarKey()"
+                                                class="flex-grow focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2 h-14 text-xl"></button>
+                                        <!-- spacebar -->
+                                        <button onclick="displayValue('<')"
+                                                class="w-16 focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2 h-14 text-xl">&lt</button>
+                                        <button onclick="displayValue('>')"
+                                                class="w-16 focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2 h-14 text-xl">&gt</button>
+                                        <button onclick="displayValue(':')"
+                                                class="w-16 focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2 h-14 text-xl">:</button>
+                                        <button onclick="clearData()"
+                                                class="w-20 focus:outline-none text-white bg-gray-600 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium  text-sm px-3 py-2.5 me-1 mb-2 h-14 text-xl">Delete</button>
+                                </div>
+
+
+                        </div>
+                </div>
+
+        </div>
+
+        <script>
+                var caps = false;
+                function displayValue(val) {
+                        console.log(val);
+
+                        var inp = document.getElementById('data').value;
+
+                        // If val is a letter, check CapsLock
+                        if (val.match(/[a-zA-Z]/)) { // only letters
+                                if (caps) {
+                                        val = val.toUpperCase();
+                                } else {
+                                        val = val.toLowerCase();
+                                }
+                        }
+
+                        inp.value += val;
+                        console.log(inp);
+                        console.log(val);
+
+                        document.getElementById('data').value += val
+                        document.getElementById('data').focus()
+                }
+
+                function removeItem() {
+                        document.getElementById('data').value = (document.getElementById('data').value.slice(0, -1))
+                        document.getElementById('data').focus()
+                }
+
+                function tabKey() {
+                        document.getElementById('data').value += "  "
+                        document.getElementById('data').focus()
+                }
+
+                function toggleCaps() {
+                        caps = !caps;
+                        var capsBtn = document.getElementById('caps');
+                        if (caps) {
+                                capsBtn.style.backgroundColor = "blue";
+                        } else {
+                                capsBtn.style.backgroundColor = "";
+                        }
+                }
+
+                function enterKey() {
+                        document.getElementById('data').value += `\n`
+                        document.getElementById('data').focus()
+                }
+
+                function SpacebarKey() {
+                        document.getElementById('data').value += " "
+                        document.getElementById('data').focus()
+                }
+
+                function clearData() {
+                        document.getElementById('data').value = ""
+                        document.getElementById('data').focus()
+                }
+
+        </script>
+</body>
+
+</html>
